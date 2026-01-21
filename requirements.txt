@@ -1,0 +1,10 @@
+flask
+groq
+python-dotenv
+flask-sqlalchemy
+flask-login
+flask-migrate
+flask-wtf
+email-validator
+authlib
+requests
